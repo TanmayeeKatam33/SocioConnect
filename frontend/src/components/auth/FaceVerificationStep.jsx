@@ -22,7 +22,7 @@ let modelsLoadedPromise = null;
 function ensureModelsLoaded() {
   if (!modelsLoadedPromise) {
     modelsLoadedPromise = faceapi.nets.ssdMobilenetv1
-      .loadFromUri("/models")
+      .loadFromUri(`${import.meta.env.BASE_URL}models`)
       .catch((err) => {
         modelsLoadedPromise = null;
         throw err;
