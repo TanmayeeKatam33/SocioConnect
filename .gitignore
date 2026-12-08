@@ -1,0 +1,46 @@
+# Secrets / local environment
+.env
+**/.env
+.env.local
+**/.env.local
+.env.*.local
+backend/.env
+frontend/.env
+face-verification-service/.env
+
+# Dependencies / generated builds
+node_modules/
+**/node_modules/
+frontend/dist/
+**/dist/
+backend/target/
+**/target/
+build/
+**/.mvn/wrapper/dists/
+
+# Python environments / caches
+venv/
+**/venv/
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Uploads / runtime artifacts
+uploads/
+backend/uploads/
+*.log
+*.tmp
+*.bak
+*_backup.sql
+*.backup
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/

@@ -1,0 +1,2 @@
+/** @type {import('tailwindcss').Config} */
+export default { content: ['./index.html','./src/**/*.{js,jsx}'], theme: { extend: { colors: { brand:'#2563eb', ink:'#16151d', lavender:'#eef4ff' }, boxShadow:{soft:'0 12px 40px rgba(15,27,51,.10)'} } }, plugins: [] }
